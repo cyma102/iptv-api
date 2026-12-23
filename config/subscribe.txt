@@ -1,12 +1,10 @@
-# 这是订阅源列表，每行一个订阅地址
-# 支持设置UA：https://xxx.com/subscribe.m3u UA="xxx"
-# This is a list of subscription sources, with one subscription address per line
-# Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
-
-
-
-
-
-[WHITELIST]
-# 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
-# This is the whitelist for subscription sources. Subscription sources in the whitelist will not participate in speed testing and will always be retained at the front of the results.
+https://66-b41.pages.dev/live.m3u
+https://wget.la/https://github.com/yanghanhanyingshi/JYYS/blob/main/live.txt
+https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt
+https://iptv.445569.xyz/live.m3u
+http://wangziduoqing.com/yuan/zb.txt
+https://gh-proxy.org/https://github.com/yanghanhanyingshi/JYYS/blob/main/live_sources.m3u
+https://raw.githubusercontent.com/wymstar/ttv/refs/heads/main/live.txt
+https://g.blfrp.cn/https://raw.githubusercontent.com/cyh92/live/refs/heads/main/source/migu.m3u
+https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt
+https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/others.txt
